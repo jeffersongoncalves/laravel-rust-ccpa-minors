@@ -18,8 +18,8 @@ Rust port of [jeffersongoncalves/laravel-ccpa-minors](https://github.com/jeffers
 
 ```toml
 [dependencies]
-laravel-rust-privacy = "0.2"
-laravel-rust-ccpa-minors = "0.1"
+jeffersongoncalves-laravel-rust-privacy = "0.2"
+jeffersongoncalves-laravel-rust-ccpa-minors = "0.1"
 ```
 
 ```rust
